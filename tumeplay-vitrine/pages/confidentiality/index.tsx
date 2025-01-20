@@ -33,7 +33,7 @@ const Confidentiatily = () => {
         </Text>
         <Text py={2}>
           Notre application est réalisée au sein du ministère des solidarités et
-          de la santé.
+          de la santé. test
         </Text>
         <Text fontFamily="heading" fontWeight="bold" as="u" fontSize="xl">
           Quelles informations nous avons sur vous ?
